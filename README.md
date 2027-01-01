@@ -255,11 +255,20 @@ Thank you for contributing to **RSTF**!
 ## Important Security Notice
 **This software contains no backdoors.** Loss of your password or keyfile will make data irrecoverable. RSTF's cryptography is designed to resist brute-force attacks. Always secure backups and use strong, unique passwords.
 
+> [!WARNING]
+> **Known Limitations & Maintenance Status**
+> - **Maintenance Schedule:** Active development and security patches are temporarily paused while the maintainer focuses on school commitments.
+> - **Archive Integrity (Stream Truncation):** Currently, RSTF does not verify a final EOF authentication tag on streams. Always verify your backups (e.g., via `rstf list` or checksums) after transferring archives over unstable connections.
+> - **Untrusted Archives:** Do not run `rstf unpack` on `.rstf` archives received from untrusted sources, as filename path sanitization is still pending implementation.
+> - **Cipher Note:** Current releases use standard `ChaCha20-Poly1305` (`StreamBE32`) rather than `XChaCha20-Poly1305`.
+
+
 ---
 
 ## Author
 
-**William Nathanael** (`@dogesenic`)
+**William Nathanael** (`@dogesenic`) 
+**New Account:** (`@nlcwilliamcdr`)
 
 > **Note on Project Migration:**  This repository is the official and current home of the **rstf-rust** project. 
 > Development has been migrated to this account (`@dogesenic`) following access 
