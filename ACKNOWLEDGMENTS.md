@@ -17,4 +17,4 @@ The following technologies were instrumental in the development of this project:
 Finally, I would like to thank the security researchers and developers whose commitment to data privacy and encryption protocols continues to inspire my work in cybersecurity.
 
 ---
-*Maintained by [dogesenic](https://github.com/dogesenic)*
+*Maintained by [@dogesenic](https://github.com/dogesenic) [@nlcwilliamcdr](https://github.com/nlcwilliamcdr)*
